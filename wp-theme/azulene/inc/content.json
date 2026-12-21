@@ -1,0 +1,610 @@
+{
+    "front": "index",
+    "options": {
+        "header": {
+            "link_url": "https://www.celebrationpointe.com/temp/",
+            "text": "Celebration Pointe<span>Azulene Day Spa II</span>",
+            "items": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Shops",
+                            "url": "https://www.celebrationpointe.com/shop-eat/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Dining",
+                            "url": "https://www.celebrationpointe.com/shop-eat/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Play",
+                            "url": "https://www.celebrationpointe.com/play-stay/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Hotels",
+                            "url": "https://www.celebrationpointe.com/play-stay/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Events",
+                            "url": "https://www.celebrationpointe.com/events/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Homes",
+                            "url": "https://cprealtygnv.com/"
+                        }
+                    }
+                }
+            ],
+            "link": {
+                "$link": {
+                    "title": "Visit Us",
+                    "url": "#contact"
+                }
+            },
+            "link_url_2": "#"
+        },
+        "footer": {
+            "link_url": "https://www.celebrationpointe.com/temp/",
+            "text": "Celebration Pointe<span>Gainesville, FL</span>",
+            "items": [
+                {
+                    "link_url": "https://twitter.com/celebrationpt",
+                    "uk_icon": "twitter"
+                },
+                {
+                    "link_url": "https://www.facebook.com/celebrationpointeFL/",
+                    "uk_icon": "facebook"
+                }
+            ],
+            "items_2": [
+                {
+                    "link_url": "https://www.youtube.com/user/celebrationpointe",
+                    "uk_icon": "youtube"
+                },
+                {
+                    "link_url": "https://www.instagram.com/celebrationpointe/",
+                    "uk_icon": "instagram"
+                }
+            ],
+            "items_3": [
+                {
+                    "heading": "Explore",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Shops",
+                                    "url": "https://www.celebrationpointe.com/shop-eat/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Restaurants",
+                                    "url": "https://www.celebrationpointe.com/shop-eat/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Activities",
+                                    "url": "https://www.celebrationpointe.com/play-stay/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "News",
+                                    "url": "https://www.celebrationpointe.com/news/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Events",
+                                    "url": "https://www.celebrationpointe.com/events/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Hotels",
+                                    "url": "https://www.celebrationpointe.com/play-stay/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Residential",
+                                    "url": "https://www.celebrationpointe.com/live-work/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Office Spaces",
+                                    "url": "https://www.celebrationpointe.com/live-work/"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "heading": "Connect",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Contact",
+                                    "url": "https://www.celebrationpointe.com/contact/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Guest Info",
+                                    "url": "https://www.celebrationpointe.com/play-stay/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Gift Cards",
+                                    "url": "https://pos2.zota.us/#/buy-gc/azulene3201"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Careers",
+                                    "url": "https://www.celebrationpointe.com/jobs/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Retail Leasing",
+                                    "url": "https://www.celebrationpointe.com/leasing/"
+                                }
+                            }
+                        }
+                    ]
+                },
+                {
+                    "heading": "Visit",
+                    "sub_items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Directory",
+                                    "url": "https://www.celebrationpointe.com/shop-eat/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Driving Directions",
+                                    "url": "https://www.celebrationpointe.com/contact/"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Celebration Pointe Map",
+                                    "url": "https://www.celebrationpointe.com/contact/"
+                                }
+                            }
+                        }
+                    ]
+                }
+            ],
+            "text_2": "<p>&copy; 2026 Celebration Pointe. All rights reserved.</p>",
+            "link_url_2": "https://www.celebrationpointe.com/temp/",
+            "text_3": "Celebration Pointe<span>Azulene Day Spa II</span>",
+            "items_4": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Shops",
+                            "url": "https://www.celebrationpointe.com/shop-eat/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Dining",
+                            "url": "https://www.celebrationpointe.com/shop-eat/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Play",
+                            "url": "https://www.celebrationpointe.com/play-stay/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Hotels",
+                            "url": "https://www.celebrationpointe.com/play-stay/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Events",
+                            "url": "https://www.celebrationpointe.com/events/"
+                        }
+                    }
+                },
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Homes",
+                            "url": "https://cprealtygnv.com/"
+                        }
+                    }
+                }
+            ],
+            "items_5": [
+                {
+                    "link": {
+                        "$link": {
+                            "title": "Visit Azulene",
+                            "url": "#contact"
+                        }
+                    }
+                }
+            ]
+        }
+    },
+    "pages": {
+        "index": {
+            "title": "Home",
+            "slug": "home",
+            "type": "page",
+            "excerpt": "Azulene Day Spa II at Celebration Pointe, Gainesville. Manicures, pedicures, massage, skin care, hair and more. Open 7 days, walk-ins welcome.",
+            "hide_header": false,
+            "hide_footer": false,
+            "body": "",
+            "sections": [
+                {
+                    "acf_fc_layout": "hero_full_width_image_centered_t",
+                    "image": {
+                        "$img": "images/hero-pedicure-room.jpg",
+                        "alt": "Azulene Day Spa II pedicure room"
+                    },
+                    "heading": "Celebration Pointe &middot; Gainesville",
+                    "heading_2": "AZULENE<br /><span class=\"font-secondary uk-text-accent\">Day Spa</span> II",
+                    "text": "One of the largest and most elegant spas in North Central Florida &mdash; with a wine bar to help you unwind.",
+                    "buttons": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Book a Visit",
+                                    "url": "#contact"
+                                }
+                            },
+                            "css_class": "uk-button uk-button-accent"
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "View Services",
+                                    "url": "#services"
+                                }
+                            },
+                            "css_class": "uk-button uk-button-outline uk-margin-small-left"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "hours_walk_ins_split_band",
+                    "heading": "Open 7 days a week",
+                    "items": [
+                        {
+                            "text": "<span>Mon–Sat</span> 10am – 8pm"
+                        },
+                        {
+                            "text": "<span>Sun</span> Noon – 6pm"
+                        }
+                    ],
+                    "heading_2": "Appointments or walk-ins",
+                    "text": "<p>Book ahead, or just drop by &mdash; we always welcome walk-ins.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Call (352) 792-6626",
+                            "url": "tel:+13527926626"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "welcome",
+                    "heading": "Let the pampering begin",
+                    "text": "Have you had a stressful week? Do you have a wedding coming up? Or are you just looking to relax with a glass of wine and a pedicure? We offer flexible appointment times to fit the busiest of schedules, and we’re committed to ensuring that every time you visit us you are 100% satisfied. The Azulene staff is experienced in taking excellent care of you.",
+                    "items": [
+                        {
+                            "uk_icon": "icon: home; ratio: 1.6",
+                            "heading": "One of the largest spas around",
+                            "text": "<p>A spacious, elegant setting, among the biggest in North Central Florida.</p>"
+                        },
+                        {
+                            "uk_icon": "icon: star; ratio: 1.6",
+                            "heading": "A wine bar to unwind",
+                            "text": "<p>Enjoy a glass while you're treated. Perfect for a girls' day or pre-wedding prep.</p>"
+                        }
+                    ],
+                    "heading_2": "An experienced team",
+                    "text_2": "<p>Our staff knows how to take excellent care of you, every single visit.</p>"
+                },
+                {
+                    "acf_fc_layout": "services_tabs",
+                    "heading": "What we offer",
+                    "heading_2": "Tons of Services",
+                    "text": "<p>In addition to manicures and pedicures, we have a wide variety of services no one else can match.</p>",
+                    "items": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Nails",
+                                    "url": "#"
+                                }
+                            }
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Spa & Body",
+                                    "url": "#"
+                                }
+                            }
+                        },
+                        {
+                            "link": {
+                                "$link": {
+                                    "title": "Hair",
+                                    "url": "#"
+                                }
+                            }
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "image": {
+                                "$img": "images/service-nails.jpg",
+                                "alt": "Hand-painted Halloween nail art"
+                            },
+                            "heading": "Nails",
+                            "sub_items": [
+                                {
+                                    "item": "Manicures"
+                                },
+                                {
+                                    "item": "Pedicures"
+                                }
+                            ]
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "image": {
+                                "$img": "images/service-facial.jpg",
+                                "alt": "Skin care treatment"
+                            },
+                            "heading": "Spa &amp; Body",
+                            "sub_items": [
+                                {
+                                    "item": "Day spa packages"
+                                },
+                                {
+                                    "item": "Massage therapy"
+                                },
+                                {
+                                    "item": "Skin care"
+                                },
+                                {
+                                    "item": "Waxing"
+                                },
+                                {
+                                    "item": "Microblading"
+                                }
+                            ]
+                        },
+                        {
+                            "image": {
+                                "$img": "images/service-hair.jpg",
+                                "alt": "Haircut and styling"
+                            },
+                            "heading": "Hair",
+                            "sub_items": [
+                                {
+                                    "item": "Haircuts and styling"
+                                },
+                                {
+                                    "item": "Hair coloring"
+                                },
+                                {
+                                    "item": "And more!"
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "description_image_left",
+                    "image": {
+                        "$img": "images/pedicure-chairs.jpg",
+                        "alt": "Pedicure stations"
+                    },
+                    "heading": "Our standard",
+                    "heading_2": "Super clean",
+                    "text": "<p>Unlike some spas that only clean after closing, Azulene is constantly cleaned throughout the day to ensure the conditions are as safe and sanitary as possible.</p>",
+                    "items": [
+                        {
+                            "item": "Instruments medically sterilized and disinfected after each use"
+                        },
+                        {
+                            "item": "Buffers and files used only once, then discarded"
+                        },
+                        {
+                            "item": "Liner protection on every pedicure tub"
+                        },
+                        {
+                            "item": "Fresh water jets for pedicure procedures"
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "gallery_slider",
+                    "heading": "Inside the Spa",
+                    "link_url": "#",
+                    "link_url_2": "#",
+                    "items": [
+                        {
+                            "link_url": "{{asset:images/pedicure-thrones.jpg}}",
+                            "image": {
+                                "$img": "images/pedicure-thrones.jpg",
+                                "alt": "Pedicure thrones"
+                            }
+                        },
+                        {
+                            "link_url": "{{asset:images/manicure-stations.jpg}}",
+                            "image": {
+                                "$img": "images/manicure-stations.jpg",
+                                "alt": "Manicure stations"
+                            }
+                        },
+                        {
+                            "link_url": "{{asset:images/hero-pedicure-room.jpg}}",
+                            "image": {
+                                "$img": "images/hero-pedicure-room.jpg",
+                                "alt": "Pedicure room"
+                            }
+                        },
+                        {
+                            "link_url": "{{asset:images/pedicure-chairs.jpg}}",
+                            "image": {
+                                "$img": "images/pedicure-chairs.jpg",
+                                "alt": "Pedicure chairs"
+                            }
+                        },
+                        {
+                            "link_url": "{{asset:images/service-nails.jpg}}",
+                            "image": {
+                                "$img": "images/service-nails.jpg",
+                                "alt": "Nail art"
+                            }
+                        },
+                        {
+                            "link_url": "{{asset:images/service-facial.jpg}}",
+                            "image": {
+                                "$img": "images/service-facial.jpg",
+                                "alt": "Skin care treatment"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "acf_fc_layout": "gift_cards_boxed_over_image",
+                    "image": {
+                        "$img": "images/gift-pedicure-lounge.jpg",
+                        "alt": "Azulene Day Spa pedicure lounge"
+                    },
+                    "heading": "Gift Cards",
+                    "heading_2": "Give the Gift of <span class=\"font-secondary uk-text-accent-dark\">Pampering</span>",
+                    "text": "<p>A trip to Azulene Day Spa II makes the perfect gift for someone special. Purchase one online or at the spa.</p>",
+                    "link": {
+                        "$link": {
+                            "title": "Buy Now",
+                            "url": "https://pos2.zota.us/#/buy-gc/azulene3201"
+                        }
+                    }
+                },
+                {
+                    "acf_fc_layout": "contact_info_left_map_right",
+                    "heading": "Contact Us",
+                    "items": [
+                        {
+                            "text": "Address",
+                            "text_2": "3201 SW 45th St #30, Gainesville, FL 32608"
+                        }
+                    ],
+                    "items_2": [
+                        {
+                            "text": "Phone",
+                            "link": {
+                                "$link": {
+                                    "title": "(352) 792-6626",
+                                    "url": "tel:+13527926626"
+                                }
+                            }
+                        }
+                    ],
+                    "items_3": [
+                        {
+                            "uk_icon": "clock",
+                            "text": "Hours",
+                            "text_2": "Mon–Sat 10am–8pm &middot; Sun noon–6pm"
+                        },
+                        {
+                            "uk_icon": "user",
+                            "text": "Store Manager",
+                            "text_2": "Nathan Ly"
+                        }
+                    ],
+                    "items_4": [
+                        {
+                            "link_url": "https://www.facebook.com/azulenedayspaII/",
+                            "uk_icon": "facebook"
+                        },
+                        {
+                            "link_url": "https://www.instagram.com/azulenedayspaii/",
+                            "uk_icon": "instagram"
+                        }
+                    ],
+                    "text": "<p><a href=\"https://azulenedayspagainesville.com/\" class=\"uk-button uk-button-primary\">Visit Website</a></p>",
+                    "embed_url": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d13873.09444603043!2d-82.3956328!3d29.6247955!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88e8bd2a44f3eabb%3A0x3c6befa8f1597bed!2sCelebration%20Pointe!5e0!3m2!1sen!2sus!4v1689370027298!5m2!1sen!2sus"
+                }
+            ]
+        }
+    }
+}
